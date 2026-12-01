@@ -1,0 +1,391 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>52/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Dec 01 21:23:34 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>24 seconds (24513 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.Search_and_Cart_test.cart_Title()'><b>cart_Title</b><br>Test class: tests.Search_and_Cart_test</td>
+<td><div><pre>java.lang.AssertionError: Title not match on cart page expected [Your cart | Mstore] but found [Your cart | M Store]
+	at tests.Search_and_Cart_test.cart_Title(Search_and_Cart_test.java:64)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace509806761", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace509806761'><pre>java.lang.AssertionError: Title not match on cart page expected [Your cart | Mstore] but found [Your cart | M Store]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at tests.Search_and_Cart_test.cart_Title(Search_and_Cart_test.java:64)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>tests.Search_and_Cart_test@4c178a76</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.HomeTest_2.verifyOffice()'><b>verifyOffice</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.searchboxEnbl()'><b>searchboxEnbl</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.Search_and_Cart_test.product_2()'><b>product_2</b><br>Test class: tests.Search_and_Cart_test</td>
+<td></td>
+<td>0</td>
+<td>tests.Search_and_Cart_test@4c178a76</td></tr>
+<tr>
+<td title='tests.LoginTest_1.verifyPassword()'><b>verifyPassword</b><br>Test class: tests.LoginTest_1</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTest_1@61322f9d</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyPens()'><b>verifyPens</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.Search_and_Cart_test.product_1()'><b>product_1</b><br>Test class: tests.Search_and_Cart_test</td>
+<td></td>
+<td>0</td>
+<td>tests.Search_and_Cart_test@4c178a76</td></tr>
+<tr>
+<td title='tests.HomeTest_2.pageTitle()'><b>pageTitle</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyNewinStore()'><b>verifyNewinStore</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.AllCategoryInside()'><b>AllCategoryInside</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.drawingClick()'><b>drawingClick</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>1</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.LoginTest_1.gotoLoginpage()'><b>gotoLoginpage</b><br>Test class: tests.LoginTest_1</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTest_1@61322f9d</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyHotMovingProduct()'><b>verifyHotMovingProduct</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.logoTxtEnable()'><b>logoTxtEnable</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyPersonalCare()'><b>verifyPersonalCare</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.LoginTest_1.verifytxtonSignin()'><b>verifytxtonSignin</b><br>Test class: tests.LoginTest_1</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTest_1@61322f9d</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyProductInStoke()'><b>verifyProductInStoke</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.Search_and_Cart_test.Cart_count()'><b>Cart_count</b><br>Test class: tests.Search_and_Cart_test</td>
+<td></td>
+<td>1</td>
+<td>tests.Search_and_Cart_test@4c178a76</td></tr>
+<tr>
+<td title='tests.Search_and_Cart_test.product_3()'><b>product_3</b><br>Test class: tests.Search_and_Cart_test</td>
+<td></td>
+<td>0</td>
+<td>tests.Search_and_Cart_test@4c178a76</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyDrawingandCraft()'><b>verifyDrawingandCraft</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyMailEnable()'><b>verifyMailEnable</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyComputerPeripherals()'><b>verifyComputerPeripherals</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.logo()'><b>logo</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.LoginTest_1.clicklogin()'><b>clicklogin</b><br>Test class: tests.LoginTest_1</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest_1@61322f9d</td></tr>
+<tr>
+<td title='tests.HomeTest_2.packingClick()'><b>packingClick</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>1</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.Search_and_Cart_test.searchProduct()'><b>searchProduct</b><br>Test class: tests.Search_and_Cart_test</td>
+<td></td>
+<td>0</td>
+<td>tests.Search_and_Cart_test@4c178a76</td></tr>
+<tr>
+<td title='tests.LoginTest_1.enterMailandPassword()'><b>enterMailandPassword</b><br>Test class: tests.LoginTest_1</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTest_1@61322f9d</td></tr>
+<tr>
+<td title='tests.Search_and_Cart_test.cart_URL()'><b>cart_URL</b><br>Test class: tests.Search_and_Cart_test</td>
+<td></td>
+<td>0</td>
+<td>tests.Search_and_Cart_test@4c178a76</td></tr>
+<tr>
+<td title='tests.HomeTest_2.registerClick()'><b>registerClick</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>1</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyContactNumber()'><b>verifyContactNumber</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.LoginTest_1.signinText()'><b>signinText</b><br>Test class: tests.LoginTest_1</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTest_1@61322f9d</td></tr>
+<tr>
+<td title='tests.HomeTest_2.housekeepingClick()'><b>housekeepingClick</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>1</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyPVCfiles()'><b>verifyPVCfiles</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.visibleofSearchBox()'><b>visibleofSearchBox</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.officeClick()'><b>officeClick</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>1</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyPackingandMaterials()'><b>verifyPackingandMaterials</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.LoginTest_1.verifyEmail()'><b>verifyEmail</b><br>Test class: tests.LoginTest_1</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTest_1@61322f9d</td></tr>
+<tr>
+<td title='tests.HomeTest_2.computerClick()'><b>computerClick</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>2</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.LoginTest_1.signinEnable()'><b>signinEnable</b><br>Test class: tests.LoginTest_1</td>
+<td></td>
+<td>0</td>
+<td>tests.LoginTest_1@61322f9d</td></tr>
+<tr>
+<td title='tests.HomeTest_2.penClick()'><b>penClick</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>1</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyAllCategory()'><b>verifyAllCategory</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.Search_and_Cart_test.Cart_click()'><b>Cart_click</b><br>Test class: tests.Search_and_Cart_test</td>
+<td></td>
+<td>0</td>
+<td>tests.Search_and_Cart_test@4c178a76</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyAbouUsEnabl()'><b>verifyAbouUsEnabl</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyContactNumberEnable()'><b>verifyContactNumberEnable</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyRegisterandNote()'><b>verifyRegisterandNote</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyProductPrice()'><b>verifyProductPrice</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyLocation()'><b>verifyLocation</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyproductName()'><b>verifyproductName</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyCart()'><b>verifyCart</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyMailID()'><b>verifyMailID</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyHousekeepingMaterials()'><b>verifyHousekeepingMaterials</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.AllCategoryClick()'><b>AllCategoryClick</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+<tr>
+<td title='tests.HomeTest_2.verifyAboutus()'><b>verifyAboutus</b><br>Test class: tests.HomeTest_2</td>
+<td></td>
+<td>0</td>
+<td>tests.HomeTest_2@b2c9a9c</td></tr>
+</table><p>
+</body>
+</html>

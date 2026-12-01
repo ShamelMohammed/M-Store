@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="53" passed="52" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T21:23:34 IST" name="Suite" finished-at="2026-12-01T21:23:58 IST" duration-ms="24513">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T21:23:34 IST" name="Test" finished-at="2026-12-01T21:23:58 IST" duration-ms="24513">
+      <class name="tests.Search_and_Cart_test">
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:52 IST" name="methd" finished-at="2026-12-01T21:23:52 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="searchProduct()[pri:45, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:52 IST" name="searchProduct" finished-at="2026-12-01T21:23:53 IST" duration-ms="999" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProduct -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:53 IST" name="methd" finished-at="2026-12-01T21:23:53 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="product_1()[pri:46, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:53 IST" name="product_1" finished-at="2026-12-01T21:23:54 IST" duration-ms="972" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- product_1 -->
+        <test-method signature="product_2()[pri:47, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:54 IST" name="product_2" finished-at="2026-12-01T21:23:55 IST" duration-ms="977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- product_2 -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:54 IST" name="methd" finished-at="2026-12-01T21:23:54 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="product_3()[pri:48, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:55 IST" name="product_3" finished-at="2026-12-01T21:23:56 IST" duration-ms="847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- product_3 -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:55 IST" name="methd" finished-at="2026-12-01T21:23:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="Cart_count()[pri:49, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:56 IST" name="Cart_count" finished-at="2026-12-01T21:23:57 IST" duration-ms="1089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Cart_count -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:56 IST" name="methd" finished-at="2026-12-01T21:23:56 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="Cart_click()[pri:50, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:57 IST" name="Cart_click" finished-at="2026-12-01T21:23:58 IST" duration-ms="957" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Cart_click -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:57 IST" name="methd" finished-at="2026-12-01T21:23:57 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:58 IST" name="methd" finished-at="2026-12-01T21:23:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="cart_Title()[pri:51, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:58 IST" name="cart_Title" finished-at="2026-12-01T21:23:58 IST" duration-ms="39" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Title not match on cart page expected [Your cart | Mstore] but found [Your cart | M Store]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Title not match on cart page expected [Your cart | Mstore] but found [Your cart | M Store]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at tests.Search_and_Cart_test.cart_Title(Search_and_Cart_test.java:64)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cart_Title -->
+        <test-method signature="cart_URL()[pri:52, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:58 IST" name="cart_URL" finished-at="2026-12-01T21:23:58 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cart_URL -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.Search_and_Cart_test@4c178a76]" started-at="2026-12-01T21:23:58 IST" name="methd" finished-at="2026-12-01T21:23:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+      </class> <!-- tests.Search_and_Cart_test -->
+      <class name="tests.HomeTest_2">
+        <test-method signature="logo()[pri:8, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="logo" finished-at="2026-12-01T21:23:40 IST" duration-ms="61" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logo -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="methd" finished-at="2026-12-01T21:23:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="methd" finished-at="2026-12-01T21:23:40 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="logoTxtEnable()[pri:9, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="logoTxtEnable" finished-at="2026-12-01T21:23:40 IST" duration-ms="30" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoTxtEnable -->
+        <test-method signature="pageTitle()[pri:10, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="pageTitle" finished-at="2026-12-01T21:23:40 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageTitle -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="methd" finished-at="2026-12-01T21:23:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="methd" finished-at="2026-12-01T21:23:40 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="visibleofSearchBox()[pri:11, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="visibleofSearchBox" finished-at="2026-12-01T21:23:40 IST" duration-ms="41" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- visibleofSearchBox -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="methd" finished-at="2026-12-01T21:23:40 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="searchboxEnbl()[pri:12, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="searchboxEnbl" finished-at="2026-12-01T21:23:40 IST" duration-ms="30" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchboxEnbl -->
+        <test-method signature="verifyCart()[pri:13, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="verifyCart" finished-at="2026-12-01T21:23:40 IST" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCart -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="methd" finished-at="2026-12-01T21:23:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyAllCategory()[pri:14, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="verifyAllCategory" finished-at="2026-12-01T21:23:41 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllCategory -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:40 IST" name="methd" finished-at="2026-12-01T21:23:40 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyPens()[pri:15, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyPens" finished-at="2026-12-01T21:23:41 IST" duration-ms="65" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPens -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyOffice()[pri:16, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyOffice" finished-at="2026-12-01T21:23:41 IST" duration-ms="45" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOffice -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyRegisterandNote()[pri:17, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyRegisterandNote" finished-at="2026-12-01T21:23:41 IST" duration-ms="50" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisterandNote -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyDrawingandCraft()[pri:18, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyDrawingandCraft" finished-at="2026-12-01T21:23:41 IST" duration-ms="73" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDrawingandCraft -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyPackingandMaterials()[pri:19, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyPackingandMaterials" finished-at="2026-12-01T21:23:41 IST" duration-ms="50" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPackingandMaterials -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyComputerPeripherals()[pri:20, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyComputerPeripherals" finished-at="2026-12-01T21:23:41 IST" duration-ms="75" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyComputerPeripherals -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyHousekeepingMaterials()[pri:21, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyHousekeepingMaterials" finished-at="2026-12-01T21:23:41 IST" duration-ms="65" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHousekeepingMaterials -->
+        <test-method signature="verifyPersonalCare()[pri:22, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyPersonalCare" finished-at="2026-12-01T21:23:41 IST" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPersonalCare -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyPVCfiles()[pri:23, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyPVCfiles" finished-at="2026-12-01T21:23:41 IST" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPVCfiles -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyHotMovingProduct()[pri:24, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyHotMovingProduct" finished-at="2026-12-01T21:23:41 IST" duration-ms="38" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHotMovingProduct -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyNewinStore()[pri:25, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyNewinStore" finished-at="2026-12-01T21:23:41 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNewinStore -->
+        <test-method signature="verifyproductName()[pri:26, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyproductName" finished-at="2026-12-01T21:23:41 IST" duration-ms="59" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyproductName -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyProductPrice()[pri:27, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyProductPrice" finished-at="2026-12-01T21:23:41 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPrice -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyProductInStoke()[pri:28, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyProductInStoke" finished-at="2026-12-01T21:23:41 IST" duration-ms="50" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductInStoke -->
+        <test-method signature="verifyAboutus()[pri:29, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyAboutus" finished-at="2026-12-01T21:23:41 IST" duration-ms="63" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAboutus -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyAbouUsEnabl()[pri:30, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyAbouUsEnabl" finished-at="2026-12-01T21:23:41 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAbouUsEnabl -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="methd" finished-at="2026-12-01T21:23:41 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyLocation()[pri:31, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:41 IST" name="verifyLocation" finished-at="2026-12-01T21:23:42 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLocation -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="methd" finished-at="2026-12-01T21:23:42 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyContactNumber()[pri:32, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="verifyContactNumber" finished-at="2026-12-01T21:23:42 IST" duration-ms="55" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactNumber -->
+        <test-method signature="verifyContactNumberEnable()[pri:33, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="verifyContactNumberEnable" finished-at="2026-12-01T21:23:42 IST" duration-ms="55" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactNumberEnable -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="methd" finished-at="2026-12-01T21:23:42 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyMailID()[pri:34, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="verifyMailID" finished-at="2026-12-01T21:23:42 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMailID -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="methd" finished-at="2026-12-01T21:23:42 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyMailEnable()[pri:35, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="verifyMailEnable" finished-at="2026-12-01T21:23:42 IST" duration-ms="30" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMailEnable -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="methd" finished-at="2026-12-01T21:23:42 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="AllCategoryClick()[pri:36, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="AllCategoryClick" finished-at="2026-12-01T21:23:42 IST" duration-ms="65" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AllCategoryClick -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="methd" finished-at="2026-12-01T21:23:42 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="methd" finished-at="2026-12-01T21:23:42 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="AllCategoryInside()[pri:37, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="AllCategoryInside" finished-at="2026-12-01T21:23:42 IST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AllCategoryInside -->
+        <test-method signature="penClick()[pri:38, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="penClick" finished-at="2026-12-01T21:23:43 IST" duration-ms="1555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- penClick -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:42 IST" name="methd" finished-at="2026-12-01T21:23:42 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:43 IST" name="methd" finished-at="2026-12-01T21:23:43 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="officeClick()[pri:39, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:43 IST" name="officeClick" finished-at="2026-12-01T21:23:45 IST" duration-ms="1547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- officeClick -->
+        <test-method signature="registerClick()[pri:40, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:45 IST" name="registerClick" finished-at="2026-12-01T21:23:46 IST" duration-ms="1082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerClick -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:45 IST" name="methd" finished-at="2026-12-01T21:23:45 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="drawingClick()[pri:41, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:46 IST" name="drawingClick" finished-at="2026-12-01T21:23:47 IST" duration-ms="1014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- drawingClick -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:46 IST" name="methd" finished-at="2026-12-01T21:23:46 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="packingClick()[pri:42, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:47 IST" name="packingClick" finished-at="2026-12-01T21:23:48 IST" duration-ms="1390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- packingClick -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:47 IST" name="methd" finished-at="2026-12-01T21:23:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:48 IST" name="methd" finished-at="2026-12-01T21:23:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="computerClick()[pri:43, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:48 IST" name="computerClick" finished-at="2026-12-01T21:23:51 IST" duration-ms="2647" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- computerClick -->
+        <test-method signature="housekeepingClick()[pri:44, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:51 IST" name="housekeepingClick" finished-at="2026-12-01T21:23:52 IST" duration-ms="1263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- housekeepingClick -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.HomeTest_2@b2c9a9c]" started-at="2026-12-01T21:23:51 IST" name="methd" finished-at="2026-12-01T21:23:51 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+      </class> <!-- tests.HomeTest_2 -->
+      <class name="tests.LoginTest_1">
+        <test-method is-config="true" signature="start()[pri:0, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:34 IST" name="start" finished-at="2026-12-01T21:23:37 IST" duration-ms="3349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:37 IST" name="methd" finished-at="2026-12-01T21:23:37 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="gotoLoginpage()[pri:1, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:37 IST" name="gotoLoginpage" finished-at="2026-12-01T21:23:38 IST" duration-ms="945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- gotoLoginpage -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="methd" finished-at="2026-12-01T21:23:38 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifytxtonSignin()[pri:1, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="verifytxtonSignin" finished-at="2026-12-01T21:23:38 IST" duration-ms="45" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifytxtonSignin -->
+        <test-method signature="verifyEmail()[pri:2, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="verifyEmail" finished-at="2026-12-01T21:23:38 IST" duration-ms="28" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmail -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="methd" finished-at="2026-12-01T21:23:38 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="verifyPassword()[pri:3, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="verifyPassword" finished-at="2026-12-01T21:23:38 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPassword -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="methd" finished-at="2026-12-01T21:23:38 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="signinText()[pri:4, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="signinText" finished-at="2026-12-01T21:23:38 IST" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signinText -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="methd" finished-at="2026-12-01T21:23:38 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="methd" finished-at="2026-12-01T21:23:38 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="signinEnable()[pri:5, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:38 IST" name="signinEnable" finished-at="2026-12-01T21:23:38 IST" duration-ms="48" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signinEnable -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:39 IST" name="methd" finished-at="2026-12-01T21:23:39 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+        <test-method signature="enterMailandPassword()[pri:6, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:39 IST" name="enterMailandPassword" finished-at="2026-12-01T21:23:39 IST" duration-ms="358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterMailandPassword -->
+        <test-method signature="clicklogin()[pri:7, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:39 IST" name="clicklogin" finished-at="2026-12-01T21:23:40 IST" duration-ms="1222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clicklogin -->
+        <test-method is-config="true" signature="methd()[pri:0, instance:tests.LoginTest_1@61322f9d]" started-at="2026-12-01T21:23:39 IST" name="methd" finished-at="2026-12-01T21:23:39 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methd -->
+      </class> <!-- tests.LoginTest_1 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
