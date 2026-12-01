@@ -60,7 +60,7 @@ public class Search_and_Cart_test extends BaseClass {
 	public void cart_Title()
 	{
 		String actualTitle=sc.Cart_page_Title();
-		String expTitle="Your cart | Mstore";
+		String expTitle="Your cart | M Store";
 		Assert.assertEquals(actualTitle, expTitle,"Title not match on cart page");
 	}
 	
